@@ -1,8 +1,10 @@
-# Python
-__pycache__/
-*.pyc
-venv/
-env/
+# Dependencies
+node_modules/
+npm-debug.log*
+
+# Build output
+dist/
+build/
 
 # IDE & OS
 .vscode/
